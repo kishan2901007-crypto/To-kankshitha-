@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Forever Kankshitha ❤️</title>
+    <style>
+        :root { --pink: #fceef5; --love: #ff4d6d; --text: #4a4a4a; }
+        body { margin: 0; background: var(--pink); font-family: 'Georgia', serif; scroll-behavior: smooth; overflow-x: hidden; text-align: center; color: var(--text); }
+        section { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 50px 20px; box-sizing: border-box; }
+        .hidden { display: none; }
+        
+        /* Wax Seal Animation */
+        .wax-seal { width: 180px; cursor: pointer; animation: heartbeat 1.5s infinite; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.15)); }
+        @keyframes heartbeat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+
+        /* Polaroid Frames */
+        .polaroid { background: white; padding: 15px 15px 60px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); width: 280px; border: 1px solid #ddd; margin: 20px 0; position: relative; }
+        .polaroid img { width: 100%; height: 350px; object-fit: cover; background: #eee; }
+        .caption { position: absolute; bottom: 15px; left: 0; width: 100%; font-family: 'Dancing Script', cursive; font-size: 1.1rem; color: var(--love); font-weight: bold; }
+
+        /* Typewriter Animation */
+        .typewriter-text { 
+            display: inline-block;
+            overflow: hidden;
+            border-right: .15em solid var(--love);
+            white-space: pre-wrap;
+            margin: 0 auto;
+            letter-spacing: .05em;
+            animation: blink-caret .75s step-end infinite;
+            max-width: 600px;
+            text-align: left;
+        }
+        @keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: var(--love); } }
+
+        .btn { margin-top: 25px; padding: 15px 40px; background: var(--love); color: white; border: none; border-radius: 50px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .btn:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4); }
+
+        .letter-container { background: #fffcf2; padding: 40px; border-radius: 5px; max-width: 650px; box-shadow: 0 15px 40px rgba(0,0,0,0.05); border-left: 10px solid var(--love); }
+    </style>
+</head>
+<body>
+
+    <audio id="bgMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
+
+    <section id="s1">
+        <img src="https://i.ibb.co/WhfksjC/bc4a03e0398b55845418c99fc0cc2a75.jpg" class="wax-seal" onclick="start()">
+        <h1 style="color:var(--love)">My Dearest Kankshitha</h1>
+        <p>A 2026 surprise is waiting inside...<br><b>Tap the seal to unlock my heart</b></p>
+    </section>
+
+    <section id="s2" class="hidden">
+        <div style="font-size: 6rem; filter: drop-shadow(0 0 10px var(--love));">🪷</div>
+        <h2>The Bloom of My World</h2>
+        <p>Before you came, my life was a quiet pond. <br>You are the lotus that made it a paradise.</p>
+        <button class="btn" onclick="next('s3')">See Our Story →</button>
+    </section>
+
+    <section id="s3" class="hidden">
+        <div class="polaroid" style="transform: rotate(-2deg);">
+            <img src="pic1.jpg">
+            <div class="caption">The moment I realized it was you. ❤️</div>
+        </div>
+        <button class="btn" onclick="next('s4')">Next Page ↓</button>
+    </section>
+
+    <section id="s4" class="hidden">
+        <div class="polaroid" style="transform: rotate(3deg);">
+            <img src="pic2.jpg">
+            <div class="caption">Your smile is my favorite view.</div>
+        </div>
+        <button class="btn" onclick="next('s5')">Keep Scrolling ↓</button>
+    </section>
+
+    <section id="s5" class="hidden">
+        <div class="polaroid" style="transform: rotate(-1deg);">
+            <img src="pic3.jpg">
+            <div class="caption">In your arms, I found my home.</div>
+        </div>
+        <button class="btn" onclick="next('s6')">More Memories →</button>
+    </section>
+
+    <section id="s6" class="hidden">
+        <div class="polaroid" style="transform: rotate(2deg);">
+            <img src="pic4.jpg">
+            <div class="caption">My strength, my love, my everything.</div>
+        </div>
+        <button class="btn" onclick="next('s7')">Almost There ↓</button>
+    </section>
+
+    <section id="s7" class="hidden">
+        <div class="polaroid" style="transform: rotate(-3deg);">
+            <img src="pic5.jpg">
+            <div class="caption">Every day with you is a blessing.</div>
+        </div>
+        <button class="btn" onclick="next('s8')">Don't Stop Now ↓</button>
+    </section>
+
+    <section id="s8" class="hidden">
+        <div class="polaroid" style="transform: rotate(1deg);">
+            <img src="pic6.jpg">
+            <div class="caption">Looking forward to forever.</div>
+        </div>
+        <button class="btn" onclick="next('s9')">One Last Memory →</button>
+    </section>
+
+    <section id="s9" class="hidden">
+        <div class="polaroid" style="transform: rotate(-2deg);">
+            <img src="pic7.jpg">
+            <div class="caption">To the moon and back.</div>
+        </div>
+        <div class="polaroid" style="transform: rotate(3deg);">
+            <img src="pic8.jpg">
+            <div class="caption">The queen of my heart.</div>
+        </div>
+        <button class="btn" onclick="next('s10')">Make a Wish ✨</button>
+    </section>
+
+    <section id="s10" class="hidden">
+        <div style="font-size:7rem; cursor:pointer" onclick="blow()">🎂<div id="candle" style="display:inline-block">🕯️🔥</div></div>
+        <h2 id="wishHead">2026 is almost here...</h2>
+        <p id="wishSub">Make a wish for us and blow the candle.</p>
+        <button class="btn hidden" id="cakeBtn" onclick="next('s11')">Finally, My Message to You ↓</button>
+    </section>
+
+    <section id="s11" class="hidden">
+        <div class="letter-container">
+            <div id="typewriter" class="typewriter-text"></div>
+        </div>
+        <h1 style="font-size: 4rem; color: var(--love); margin-top: 40px;" class="hidden" id="finalNewYear">HAPPY 2026! 🥂</h1>
+    </section>
+
+    <script>
+        const fullText = `My Dearest Kankshitha,
+
+As we stand on the edge of 2026, my heart is overflowing with thoughts of you. I sat down to build this because words sometimes aren't enough to say how much I cherish you.
+
+In 2025, you were my rock. You were the person who turned my bad days into good ones and my good days into celebrations. I promise that in 2026, I will love you even harder. I will be your protector, your biggest fan, and your forever partner.
+
+I want to travel the world with you, laugh until our stomachs hurt, and grow old by your side. You are the most beautiful soul I have ever known.
+
+Always and forever yours,
+Kishan`;
+
+        function start() { document.getElementById('bgMusic').play(); next('s2'); }
+        
+        function next(id) {
+            const section = document.getElementById(id);
+            section.classList.remove('hidden');
+            section.scrollIntoView({ behavior: 'smooth' });
+            if(id === 's11') startTypewriter();
+        }
+
+        function startTypewriter() {
+            let i = 0;
+            const speed = 50; 
+            const container = document.getElementById("typewriter");
+            function type() {
+                if (i < fullText.length) {
+                    container.innerHTML += fullText.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                } else {
+                    document.getElementById('finalNewYear').classList.remove('hidden');
+                }
+            }
+            type();
+        }
+
+        function blow() {
+            document.getElementById('candle').innerHTML = "🕯️💨";
+            document.getElementById('wishHead').innerHTML = "Your wish is my command. ❤️";
+            document.getElementById('cakeBtn').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
